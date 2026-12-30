@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://virendra1239.github.io/royal-ludo/sitemap.xml
